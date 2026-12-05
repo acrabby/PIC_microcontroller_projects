@@ -140,7 +140,7 @@ void main(void) {
     SPBRG=31;		// Baud Rate Generator Register : to set 9600
 	TXSTA=0x20;		// TRANSMIT STATUS AND CONTROL REGISTER = > BRGH: High Baud Rate Select bit = High Speed	and	TXEN:Transmit Enable bit  	
 	RCSTA=0x90;		// RECEIVE STATUS AND CONTROL REGISTER => Ninth bit of Received Data + Address Detect Enable bit
-    send_string("********************** ACRABBY *********************\r\n");
+    send_string("********************** acrabby *********************\r\n");
     send_string("POT ANALOG READ AND SEND TO PC VIA UART\r\n");
     TRISAbits.RA0 = 1;
     init_adc_port();

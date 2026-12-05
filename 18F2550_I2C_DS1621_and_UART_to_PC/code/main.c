@@ -125,7 +125,7 @@ void main(void) {
     TXSTA=0x20;		// TRANSMIT STATUS AND CONTROL REGISTER = > BRGH: High Baud Rate Select bit = High Speed	and	TXEN:Transmit Enable bit  	
     RCSTA=0x90;		// RECEIVE STATUS AND CONTROL REGISTER => Ninth bit of Received Data + Address Detect Enable bit
     
-    send_string("********************** ACRABBY *********************\r\n");
+    send_string("********************** acrabby *********************\r\n");
     send_string("READ TEMPERATURE FROM DS1621 AND SEND TO PC VIA UART\r\n");
     
     while(1)
